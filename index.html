@@ -4984,7 +4984,7 @@ const base={
   hagam:{
     caseName:&#x27;&#x27;,
     service:&#x27;이하 견적서 명세표 첨부하였습니다.&#x27;,
-    pureFee:0, travel:0, specialFee:0, inspection:0, docFee:0, etc:0, deposit:500000,
+    pureFee:0, travel:0, specialFee:0, inspection:0, docFee:0, etc:0, deposit:500000, depositLabel:'착수금',
     date:getKoreaTodayText(),
     bank:&#x27;KB국민은행&#x27;, account:&#x27;532001-01-294849&#x27;, holder:&#x27;하이테크감정평가법인(주)&#x27;,
     company:&#x27;하이테크 감정평가법인 주식회사&#x27;,
@@ -4994,7 +4994,7 @@ const base={
   bareum:{
     target:&#x27;&#x27;,
     title:&#x27;감정평가 용역 견적서 제출&#x27;,
-    pureFee:0, travel:0, specialFee:0, inspection:0, docFee:0, etc:0, deposit:500000,
+    pureFee:0, travel:0, specialFee:0, inspection:0, docFee:0, etc:0, deposit:500000, depositLabel:'착수금',
     note:&#x27;상기 수수료는 감정평가금액이 변동할 경우\n변경될 수 있습니다.&#x27;,
     company:&#x27;㈜바름감정평가법인&#x27;,
     bank:&#x27;국민은행&#x27;, account:&#x27;529401-01-292371&#x27;, holder:&#x27;&#x27;,
@@ -5283,7 +5283,7 @@ function makeHagam(){
 
     &lt;div class=&quot;depositTitle&quot; contenteditable=&quot;true&quot;&gt;□ 착수금 : 평가 착수를 위한 수수료 일부 입금 요청드립니다.&lt;/div&gt;
     &lt;div class=&quot;quoteGrid depositGrid&quot;&gt;
-      &lt;div class=&quot;cell&quot;&gt;&lt;b&gt;착수금&lt;/b&gt;&lt;/div&gt;
+      &lt;div class=&quot;cell&quot;&gt;&lt;b&gt;${editText(&#x27;depositLabel&#x27;, &#x27;착수금&#x27;)}&lt;/b&gt;&lt;/div&gt;
       &lt;div class=&quot;cell&quot;&gt;${centerText(&#x27;-&#x27;)}&lt;/div&gt;
       &lt;div class=&quot;cell&quot;&gt;${moneyCell(&#x27;deposit&#x27;)}&lt;/div&gt;
       &lt;div class=&quot;cell&quot;&gt;${centerText(&#x27;-&#x27;)}&lt;/div&gt;
@@ -5360,7 +5360,7 @@ function makeBareum(){
 
     &lt;div class=&quot;depositTitle&quot; contenteditable=&quot;true&quot;&gt;${jihoSectionMark} 평가 착수를 위한 수수료 일부 착수금 입금 요청드립니다.&lt;/div&gt;
     &lt;div class=&quot;quoteGrid depositGrid&quot;&gt;
-      &lt;div class=&quot;cell&quot;&gt;착수금&lt;/div&gt;
+      &lt;div class=&quot;cell&quot;&gt;${editText(&#x27;depositLabel&#x27;, &#x27;착수금&#x27;)}&lt;/div&gt;
       &lt;div class=&quot;cell&quot;&gt;${moneyCell(&#x27;deposit&#x27;)}&lt;/div&gt;
       &lt;div class=&quot;cell&quot;&gt;${centerText(&#x27;-&#x27;)}&lt;/div&gt;
     &lt;/div&gt;
